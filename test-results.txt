@@ -1,0 +1,80 @@
+
+> us-two-rose-atelier@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: private entry, capacity, authorization, fresh sessions and close
+ok 1 - private entry, capacity, authorization, fresh sessions and close
+  ---
+  duration_ms: 54.578446
+  type: 'test'
+  ...
+# Subtest: idle rooms expire
+ok 2 - idle rooms expire
+  ---
+  duration_ms: 58.682019
+  type: 'test'
+  ...
+# Subtest: full truth game, hidden answers and correct transitions
+ok 3 - full truth game, hidden answers and correct transitions
+  ---
+  duration_ms: 70.89239
+  type: 'test'
+  ...
+# Subtest: full know game, hidden answers and correct transitions
+ok 4 - full know game, hidden answers and correct transitions
+  ---
+  duration_ms: 41.016793
+  type: 'test'
+  ...
+# Subtest: full secret game, hidden answers and correct transitions
+ok 5 - full secret game, hidden answers and correct transitions
+  ---
+  duration_ms: 33.61605
+  type: 'test'
+  ...
+# Subtest: full flirty game, hidden answers and correct transitions
+ok 6 - full flirty game, hidden answers and correct transitions
+  ---
+  duration_ms: 35.653269
+  type: 'test'
+  ...
+# Subtest: full deep game, hidden answers and correct transitions
+ok 7 - full deep game, hidden answers and correct transitions
+  ---
+  duration_ms: 34.768356
+  type: 'test'
+  ...
+# Subtest: full wheel game, hidden answers and correct transitions
+ok 8 - full wheel game, hidden answers and correct transitions
+  ---
+  duration_ms: 47.488146
+  type: 'test'
+  ...
+# Subtest: full battle game, hidden answers and correct transitions
+ok 9 - full battle game, hidden answers and correct transitions
+  ---
+  duration_ms: 33.343548
+  type: 'test'
+  ...
+# Subtest: full date game, hidden answers and correct transitions
+ok 10 - full date game, hidden answers and correct transitions
+  ---
+  duration_ms: 25.059576
+  type: 'test'
+  ...
+# Subtest: full surprise game, hidden answers and correct transitions
+ok 11 - full surprise game, hidden answers and correct transitions
+  ---
+  duration_ms: 28.177543
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 567.94499
